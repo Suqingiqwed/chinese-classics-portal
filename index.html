@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>國學經典數位導航 | 四書五經與二十四史</title>
+    <style>
+        :root {
+            --paper-bg: #fdf5e6; /* Rice paper color */
+            --ink: #2b2b2b; /* Traditional ink black */
+            --seal-red: #8B0000; /* Chinese seal red */
+            --border: #dcdcdc;
+            --link-hover: #b22222;
+        }
+        body {
+            font-family: "PMingLiU", "MingLiU", "Noto Serif CJK TC", "Songti TC", serif;
+            background-color: var(--paper-bg);
+            color: var(--ink);
+            line-height: 2.0;
+            margin: 0;
+            padding: 0;
+            background-image: linear-gradient(to right, rgba(0,0,0,0.02) 1px, transparent 1px);
+            background-size: 40px 100%;
+        }
+        header {
+            text-align: center;
+            padding: 60px 20px 40px;
+            border-bottom: 2px solid var(--seal-red);
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        h1 {
+            font-size: 3.5rem;
+            font-weight: normal;
+            letter-spacing: 15px;
+            margin: 0;
+            color: var(--ink);
+        }
+        h1 .seal {
+            display: inline-block;
+            background-color: var(--seal-red);
+            color: #fff;
+            padding: 5px;
+            font-size: 1rem;
+            vertical-align: top;
+            letter-spacing: 2px;
+            writing-mode: vertical-rl;
+            border-radius: 2px;
+            margin-left: 10px;
+        }
+        .subtitle {
+            font-size: 1.2rem;
+            color: #555;
+            margin-top: 20px;
+            letter-spacing: 5px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+        .section {
+            background: rgba(255,255,255,0.4);
+            border: 1px solid var(--border);
+            padding: 30px;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.05);
+        }
+        .section-title {
+            font-size: 2rem;
+            border-bottom: 1px dashed var(--ink);
+            padding-bottom: 15px;
+            margin-top: 0;
+            letter-spacing: 5px;
+            color: var(--seal-red);
+            text-align: center;
+        }
+        ul.book-list {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+            columns: 2;
+        }
+        ul.book-list li {
+            margin-bottom: 15px;
+            font-size: 1.3rem;
+        }
+        ul.book-list a {
+            color: var(--ink);
+            text-decoration: none;
+            border-bottom: 1px dotted #ccc;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+        ul.book-list a:hover {
+            color: var(--seal-red);
+            border-bottom: 1px solid var(--seal-red);
+            transform: translateX(5px);
+        }
+        .full-width {
+            grid-column: 1 / -1;
+        }
+        .twenty-four-histories {
+            columns: 4;
+        }
+        .twenty-four-histories li {
+            font-size: 1.1rem;
+            margin-bottom: 12px;
+        }
+        footer {
+            text-align: center;
+            padding: 40px;
+            border-top: 1px solid var(--border);
+            margin-top: 60px;
+            font-size: 0.9rem;
+            color: #666;
+            letter-spacing: 2px;
+        }
+        .external-note {
+            font-size: 0.85rem;
+            color: #888;
+            margin-left: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>國學數位導航<span class="seal">樞紐</span></h1>
+        <div class="subtitle">連接至《中國哲學書電子化計劃》與各大開源古籍資料庫</div>
+    </header>
+
+    <div class="container">
+        <!-- 四書 -->
+        <div class="section">
+            <h2 class="section-title">四書</h2>
+            <ul class="book-list">
+                <li><a href="https://ctext.org/daxue/zh" target="_blank">大學</a><span class="external-note">↗</span></li>
+                <li><a href="https://ctext.org/zhongyong/zh" target="_blank">中庸</a><span class="external-note">↗</span></li>
+                <li><a href="https://ctext.org/analects/zh" target="_blank">論語</a><span class="external-note">↗</span></li>
+                <li><a href="https://ctext.org/mengzi/zh" target="_blank">孟子</a><span class="external-note">↗</span></li>
+            </ul>
+        </div>
+
+        <!-- 五經 -->
+        <div class="section">
+            <h2 class="section-title">五經</h2>
+            <ul class="book-list">
+                <li><a href="https://ctext.org/book-of-poetry/zh" target="_blank">詩經</a><span class="external-note">↗</span></li>
+                <li><a href="https://ctext.org/shang-shu/zh" target="_blank">尚書</a><span class="external-note">↗</span></li>
+                <li><a href="https://ctext.org/liji/zh" target="_blank">禮記</a><span class="external-note">↗</span></li>
+                <li><a href="https://ctext.org/book-of-changes/zh" target="_blank">周易</a><span class="external-note">↗</span></li>
+                <li><a href="https://ctext.org/chun-qiu-zuo-zhuan/zh" target="_blank">春秋左傳</a><span class="external-note">↗</span></li>
+            </ul>
+        </div>
+
+        <!-- 二十四史 -->
+        <div class="section full-width">
+            <h2 class="section-title">正史：二十四史 (精選直達)</h2>
+            <ul class="book-list twenty-four-histories">
+                <li><a href="https://ctext.org/shiji/zh" target="_blank">史記</a><span class="external-note">↗</span></li>
+                <li><a href="https://ctext.org/han-shu/zh" target="_blank">漢書</a><span class="external-note">↗</span></li>
+                <li><a href="https://ctext.org/hou-han-shu/zh" target="_blank">後漢書</a><span class="external-note">↗</span></li>
+                <li><a href="https://ctext.org/sanguozhi/zh" target="_blank">三國志</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E6%99%8B%E6%9B%B8" target="_blank">晉書</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E5%AE%8B%E6%9B%B8" target="_blank">宋書</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E5%8D%97%E9%BD%8A%E6%9B%B8" target="_blank">南齊書</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E6%A2%81%E6%9B%B8" target="_blank">梁書</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E9%99%B3%E6%9B%B8" target="_blank">陳書</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E9%AD%8F%E6%9B%B8" target="_blank">魏書</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E5%8C%97%E9%BD%8A%E6%9B%B8" target="_blank">北齊書</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E5%91%A8%E6%9B%B8" target="_blank">周書</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E9%9A%8B%E6%9B%B8" target="_blank">隋書</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E5%8D%97%E5%8F%B2" target="_blank">南史</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E5%8C%97%E5%8F%B2" target="_blank">北史</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E8%88%8A%E5%94%90%E6%9B%B8" target="_blank">舊唐書</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E6%96%B0%E5%94%90%E6%9B%B8" target="_blank">新唐書</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E8%88%8A%E4%BA%94%E4%BB%A3%E5%8F%B2" target="_blank">舊五代史</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E6%96%B0%E4%BA%94%E4%BB%A3%E5%8F%B2" target="_blank">新五代史</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E5%AE%8B%E5%8F%B2" target="_blank">宋史</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E9%81%BC%E5%8F%B2" target="_blank">遼史</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E9%87%91%E5%8F%B2" target="_blank">金史</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E5%85%83%E5%8F%B2" target="_blank">元史</a><span class="external-note">↗</span></li>
+                <li><a href="https://zh.wikisource.org/wiki/%E6%98%8E%E5%8F%B2" target="_blank">明史</a><span class="external-note">↗</span></li>
+            </ul>
+        </div>
+    </div>
+
+    <footer>
+        <p>此為《國學經典》聚合導航入口 · 所有經典典籍連結至 Ctext 與 Wikisource 開源書庫</p>
+    </footer>
+
+</body>
+</html>
